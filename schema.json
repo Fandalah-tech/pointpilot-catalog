@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PointPilot Card Catalog",
+  "type": "object",
+  "required": ["schemaVersion", "updatedAt", "sourceName", "entries"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "updatedAt": { "type": "string", "format": "date" },
+    "sourceName": { "type": "string", "minLength": 1 },
+    "disclaimer": { "type": "string" },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "displayName", "shortName", "rewardProgram", "color", "welcomeOffer", "welcomeBonusPoints", "minimumSpend", "timeframeMonths", "sourceUrl", "verifiedOn", "multipliers"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "displayName": { "type": "string", "minLength": 1 },
+          "shortName": { "type": "string", "minLength": 1 },
+          "rewardProgram": { "type": "string", "minLength": 1 },
+          "color": { "type": "string", "pattern": "^[0-9A-Fa-f]{6}$" },
+          "welcomeOffer": { "type": "string" },
+          "welcomeBonusPoints": { "type": "integer", "minimum": 0 },
+          "minimumSpend": { "type": "number", "minimum": 0 },
+          "timeframeMonths": { "type": "integer", "minimum": 0 },
+          "offerEndDate": { "type": ["string", "null"], "format": "date" },
+          "sourceUrl": { "type": "string", "pattern": "^https://" },
+          "verifiedOn": { "type": "string", "format": "date" },
+          "multipliers": {
+            "type": "object",
+            "additionalProperties": { "type": "number", "minimum": 0 }
+          }
+        }
+      }
+    }
+  }
+}
