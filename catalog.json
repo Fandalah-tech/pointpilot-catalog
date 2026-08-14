@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-08-11",
-  "sourceName": "Milesopedia",
+  "updatedAt": "2026-08-14",
+  "sourceName": "Sources officielles et partenaires",
   "disclaimer": "Les offres peuvent changer. Vérifiez toujours les modalités officielles de l’émetteur.",
   "entries": [
     {
@@ -132,6 +132,84 @@
         "AIR_CANADA": 2,
         "TRAVEL": 2,
         "OTHER": 1
+      }
+    },
+    {
+      "id": "td_aeroplan_visa_infinite",
+      "displayName": "Visa Infinite TD Aéroplan",
+      "shortName": "TD Aéroplan",
+      "rewardProgram": "Aéroplan",
+      "color": "1B5E20",
+      "welcomeOffer": "Jusqu’à 40 000 points Aéroplan et remise des frais annuels la première année",
+      "welcomeBonusPoints": 25000,
+      "minimumSpend": 3000,
+      "timeframeMonths": 3,
+      "offerEndDate": null,
+      "sourceUrl": "https://www.td.com/ca/fr/services-bancaires-personnels/produits/cartes-de-credit/aeroplan/carte-visa-infinite-aeroplan/quebec",
+      "verifiedOn": "2026-08-14",
+      "multipliers": {
+        "GROCERIES": 1.5,
+        "DINING": 1,
+        "GAS": 1.5,
+        "CONVENIENCE": 1,
+        "TRANSIT": 1,
+        "RECURRING": 1,
+        "STREAMING": 1,
+        "AIR_CANADA": 1.5,
+        "TRAVEL": 1,
+        "OTHER": 1
+      }
+    },
+    {
+      "id": "cibc_aeroplan_visa_infinite",
+      "displayName": "Visa Infinite CIBC Aéroplan",
+      "shortName": "CIBC Aéroplan",
+      "rewardProgram": "Aéroplan",
+      "color": "8B1E3F",
+      "welcomeOffer": "Jusqu’à 50 000 points Aéroplan et remboursement des frais annuels",
+      "welcomeBonusPoints": 25000,
+      "minimumSpend": 6000,
+      "timeframeMonths": 6,
+      "offerEndDate": null,
+      "sourceUrl": "https://www.cibc.com/fr/personal-banking/credit-cards/all-credit-cards/aeroplan-visa-infinite-card.html",
+      "verifiedOn": "2026-08-14",
+      "multipliers": {
+        "GROCERIES": 1.5,
+        "DINING": 1,
+        "GAS": 1.5,
+        "CONVENIENCE": 1,
+        "TRANSIT": 1,
+        "RECURRING": 1,
+        "STREAMING": 1,
+        "AIR_CANADA": 1.5,
+        "TRAVEL": 1,
+        "OTHER": 1
+      }
+    },
+    {
+      "id": "bmo_air_miles_world_elite",
+      "displayName": "Mastercard BMO AIR MILES World Elite",
+      "shortName": "BMO AIR MILES",
+      "rewardProgram": "AIR MILES",
+      "color": "005EB8",
+      "welcomeOffer": "Offre limitée de 2 000 milles AIR MILES en prime",
+      "welcomeBonusPoints": 2000,
+      "minimumSpend": 0,
+      "timeframeMonths": 0,
+      "offerEndDate": null,
+      "sourceUrl": "https://www.bmo.com/principal/particuliers/cartes-de-credit/bmo-air-miles-world-elite-mastercard",
+      "verifiedOn": "2026-08-14",
+      "multipliers": {
+        "GROCERIES": 0.1,
+        "DINING": 0.1,
+        "GAS": 0.1,
+        "CONVENIENCE": 0.1,
+        "TRANSIT": 0.1,
+        "RECURRING": 0.1,
+        "STREAMING": 0.1,
+        "AIR_CANADA": 0.1,
+        "TRAVEL": 0.1,
+        "OTHER": 0.1
       }
     }
   ]
